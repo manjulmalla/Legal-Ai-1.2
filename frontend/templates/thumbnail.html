@@ -1,0 +1,75 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Legal AI</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+</head>
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<div class="top-bar">
+    <div class="top-left">
+        Manjul Malla(Roll No. 21)| Bilakshan Bikram Bist(Roll No. 16) | Jeyush Pokhrel(Roll No. 19)
+    </div>
+    <div class="top-right">
+        College Project | Legal AI Assistant
+    </div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+    <div class="logo">
+        Legal<span> AI Assistant</span>
+    </div>
+
+   
+<div class="top-left">
+  
+    <a href="{% url 'login' %}" class="consult-btn">
+        Login →
+    </a>
+
+    <a href="{% url 'register' %}" class="consult-btn">
+        Register →
+    </a>
+</div>
+</header>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero">
+    <div class="hero-overlay"></div>
+
+    <!-- Slides container -->
+    <div class="hero-slides">
+        <div class="hero-slide active">
+            <img src="{% static 'images/p1.jpg' %}" alt="Slide 1">
+            <h1>“Justice, Powered by AI”</h1>
+        </div>
+        <div class="hero-slide">
+            <img src="{% static 'images/p2.avif' %}" alt="Slide 2">
+            <h1>“Your Legal Assistant 24/7”</h1>
+        </div>
+        <div class="hero-slide">
+            <img src="{% static 'images/p3.jpeg' %}" alt="Slide 3">
+            <h1>“Simplifying Law, One Case at a Time”</h1>
+        </div>
+    </div>
+
+    <!-- Navigation arrows -->
+    <div class="hero-nav">
+        <span class="arrow prev">←</span>
+        <span class="slide-counter">01 / 03</span>
+        <span class="arrow next">→</span>
+    </div>
+</section>
+
+
+<!-- ================= MAIN JS ================= -->
+<script src="{% static 'js/scroller.js' %}" ></script>
+</body>
+</html>

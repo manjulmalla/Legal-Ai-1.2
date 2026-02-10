@@ -3,6 +3,12 @@ from django.shortcuts import render, redirect
 from django.contrib import messages
 
 NODE_API = "http://localhost:7001/api"
+# -------------------------
+# first page view
+#--------------------------
+def thumbnail(request):
+    return render(request, "thumbnail.html")
+
 
 # -------------------------
 # REGISter
@@ -106,4 +112,4 @@ def login_view(request):
 #--------------------
 def logout_view(request):
     request.session.flush()
-    return redirect("login")
+    return redirect("thumbnail")

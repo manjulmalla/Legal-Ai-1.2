@@ -2,79 +2,64 @@
 {% load static %}
 
 {% block content %}
-<section id="dashboard">
-<div class="dashboard-wrapper">
+<section id="user-dashboard">
+  <div class="dashboard-wrapper">
 
-    <!-- Page Header -->
+    <!-- Header -->
     <div class="dashboard-header">
-        <h2>Dashboard</h2>
-        <p>Overview of your legal activities and insights</p>
+      <h2>Welcome, {{ user.first_name }}</h2>
+      <p>Here’s your AI activity summary and personalized insights.</p>
     </div>
 
-    <!-- Cards Section -->
+    <!-- User Stats Cards -->
     <div class="dashboard-cards">
+      <div class="dashboard-card">
+        <h3>Total Queries</h3>
+        <span class="stat">42</span>
+        <p>Questions you asked this month</p>
+      </div>
 
-        <div class="dashboard-card">
-            <div class="card-icon">⚖️</div>
-            <h3>Chatbot Interactions</h3>
-            <p>Track your recent AI conversations and responses.</p>
-            <span class="card-stat">23 chats this week</span>
-        </div>
+      <div class="dashboard-card">
+        <h3>Favorite Topics</h3>
+        <span class="stat">5</span>
+        <p>Topics you follow</p>
+      </div>
 
-        <div class="dashboard-card">
-            <div class="card-icon">📚</div>
-            <h3>Laws Explored</h3>
-            <p>See which laws you’ve searched and explored recently.</p>
-            <span class="card-stat">12 laws explored</span>
-        </div>
+      <div class="dashboard-card">
+        <h3>Active Sessions</h3>
+        <span class="stat">3</span>
+        <p>Currently interacting with AI</p>
+      </div>
 
-        <div class="dashboard-card">
-            <div class="card-icon">📝</div>
-            <h3>Saved Preferences</h3>
-            <p>Review your current personalization and notification settings.</p>
-            <span class="card-stat">3 topics selected</span>
-        </div>
-
-        <div class="dashboard-card">
-            <div class="card-icon">🔔</div>
-            <h3>Notifications</h3>
-            <p>Check your AI alerts and updates regarding legal changes.</p>
-            <span class="card-stat">2 new alerts</span>
-        </div>
-
+      <div class="dashboard-card">
+        <h3>Resolved Queries</h3>
+        <span class="stat">38</span>
+        <p>Questions answered successfully</p>
+      </div>
     </div>
 
-    <!-- Recent Activity Table -->
-    <div class="dashboard-activity">
-        <h3>Recent Activity</h3>
-        <table>
-            <thead>
-                <tr>
-                    <th>Date</th>
-                    <th>Action</th>
-                    <th>Details</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>2026-01-24</td>
-                    <td>Chatbot Question</td>
-                    <td>“What are employee rights for overtime pay?”</td>
-                </tr>
-                <tr>
-                    <td>2026-01-23</td>
-                    <td>Law Explored</td>
-                    <td>“Companies Act, 2013”</td>
-                </tr>
-                <tr>
-                    <td>2026-01-22</td>
-                    <td>Preferences Updated</td>
-                    <td>Selected topics: Corporate, Labor Law</td>
-                </tr>
-            </tbody>
-        </table>
+    <!-- Recent Queries -->
+    <div class="recent-queries">
+      <h3>Recent Queries</h3>
+      <ul>
+        <li>What is the process for filing a civil case?</li>
+        <li>Explain Section 4 of the Muluki Criminal Code</li>
+        <li>How to update legal documents online?</li>
+        <li>What are the penalties under the Evidence Act?</li>
+      </ul>
     </div>
 
-</div>
+    <!-- Suggested Topics -->
+    <div class="suggested-topics">
+      <h3>Suggested Topics</h3>
+      <div class="topics-list">
+        <span class="topic-tag">Constitution of Nepal 2072</span>
+        <span class="topic-tag">Muluki Criminal Code</span>
+        <span class="topic-tag">Evidence Act</span>
+        <span class="topic-tag">Company Act 2013</span>
+      </div>
+    </div>
+
+  </div>
 </section>
 {% endblock %}

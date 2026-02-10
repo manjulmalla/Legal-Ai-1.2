@@ -6,27 +6,14 @@
     <title>Legal AI</title>
 
     <!-- Main CSS -->
-    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
     <link rel="stylesheet" href="{% static 'css/home.css' %}">
-    <link rel="stylesheet" href="{% static 'css/chat.css' %}">
-    <link rel="stylesheet" href="{% static 'css/explorer.css' %}">
-    <link rel="stylesheet" href="{% static 'css/personalization.css' %}">
-    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
-    <link rel="stylesheet" href="{% static 'css/html.css' %}">
-    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
     <link rel="stylesheet" href="{% static 'css/auth.css' %}">
+
+  
 </head>
 <body>
 
-<!-- ================= TOP BAR ================= -->
-<div class="top-bar">
-    <div class="top-left">
-        legal ai assistant
-    </div>
-    <div class="top-right">
-        ✉ mail@legalaissistant.com
-    </div>
-</div>
 
 <!-- ================= NAVBAR ================= -->
 <header class="navbar">
@@ -35,51 +22,18 @@
     </div>
 
     <nav class="nav-links">
-        <a href="/#home">Home</a>
-        <a href="/chatbot/#chatbot">Chatbot</a>
-        <a href="/explorer/#explorer">Explorer</a>
-        <a href="/personalization/#personalization">Personalization</a>
-        <a href="/dashboard/#dashboard">Dashboard</a>
+        <a href="/home/">Home</a>
+        <a href="/chatbot/">Chatbot</a>
+        <a href="/explorer/">Explorer</a>
+        <a href="/personalization/">Personalization</a>
+        <a href="/dashboard/">Dashboard</a>
     </nav>
-
-   {% if request.session.token %}
+<!--  for logout  -->
     <a href="{% url 'logout' %}" class="consult-btn">
         Logout →
     </a>
-{% else %}
-    <a href="{% url 'login' %}" class="consult-btn">
-        Login →
-    </a>
-{% endif %}
 </header>
 
-<!-- ================= HERO SECTION ================= -->
-<section class="hero">
-    <div class="hero-overlay"></div>
-
-    <!-- Slides container -->
-    <div class="hero-slides">
-        <div class="hero-slide active">
-            <img src="{% static 'images/p1.jpg' %}" alt="Slide 1">
-            <h1>“Justice, Powered by AI”</h1>
-        </div>
-        <div class="hero-slide">
-            <img src="{% static 'images/p2.avif' %}" alt="Slide 2">
-            <h1>“Your Legal Assistant 24/7”</h1>
-        </div>
-        <div class="hero-slide">
-            <img src="{% static 'images/p3.jpeg' %}" alt="Slide 3">
-            <h1>“Simplifying Law, One Case at a Time”</h1>
-        </div>
-    </div>
-
-    <!-- Navigation arrows -->
-    <div class="hero-nav">
-        <span class="arrow prev">←</span>
-        <span class="slide-counter">01 / 03</span>
-        <span class="arrow next">→</span>
-    </div>
-</section>
 
 
 <!-- ================= PAGE CONTENT ================= -->
@@ -89,16 +43,19 @@
 </main>
 
 <!-- ================= FOOTER ================= -->
-<footer>
-        <div class="footer-container">
-            <div class="footer-item">Bilakshan Bikram Bist(Roll No. 16)</div>
-            <div class="footer-item">Jeyush Pokhrel(Roll No. 19)</div>
-            <div class="footer-item">Manjul Malla(Roll No. 21)</div>
-            <div class="footer-item">BSC.CSIT | Legal AI Project| Academic Year 2082</div>
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-members">
+            <span>Bilakshan Bikram Bist (Roll No. 16)</span>
+            <span>Jeyush Pokhrel (Roll No. 19)</span>
+            <span>Manjul Malla (Roll No. 21)</span>
         </div>
-    </footer>
 
-<!-- ================= MAIN JS ================= -->
-<script src="{% static 'js/scroller.js' %}" ></script>
+        <div class="footer-project">
+            BSC.CSIT | Legal AI Project | Academic Year 2082
+        </div>
+    </div>
+</footer>
+
 </body>
 </html>

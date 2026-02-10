@@ -20,7 +20,8 @@ from . import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('', include('home.urls')),
+    path('',views.thumbnail,name="thumbnail"),
+    path('home/', include('home.urls')),
     path('chatbot/', include('chatbot.urls')),
     path('explorer/', include('explorer.urls')),    
     path('personalization/', include('personalization.urls')),

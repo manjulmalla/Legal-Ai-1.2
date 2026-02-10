@@ -7,13 +7,6 @@
 
     <!-- Main CSS -->
     <link rel="stylesheet" href="{% static 'css/base.css' %}">
-    <link rel="stylesheet" href="{% static 'css/home.css' %}">
-    <link rel="stylesheet" href="{% static 'css/chat.css' %}">
-    <link rel="stylesheet" href="{% static 'css/explorer.css' %}">
-    <link rel="stylesheet" href="{% static 'css/personalization.css' %}">
-    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
-    <link rel="stylesheet" href="{% static 'css/html.css' %}">
-    <link rel="stylesheet" href="{% static 'css/footer.css' %}">
     <link rel="stylesheet" href="{% static 'css/auth.css' %}">
 </head>
 <body>
@@ -34,14 +27,6 @@
         Legal<span> AI Assistant</span>
     </div>
 
-    <nav class="nav-links">
-        <a href="/#home">Home</a>
-        <a href="/chatbot/#chatbot">Chatbot</a>
-        <a href="/explorer/#explorer">Explorer</a>
-        <a href="/personalization/#personalization">Personalization</a>
-        <a href="/dashboard/#dashboard">Dashboard</a>
-    </nav>
-
     <a href="{% url 'register' %}" class="consult-btn">
         Register →
     </a>
@@ -51,6 +36,15 @@
 
     <h2>Login to Legal AI</h2>
     <p>Enter your credentials to access your personalized AI assistant.</p>
+
+    <!-- Display Django messages -->
+    {% if messages %}
+      {% for message in messages %}
+        <div class="{% if message.tags %}{{ message.tags }}{% endif %}-message">
+          <p>{{ message }}</p>
+        </div>
+      {% endfor %}
+    {% endif %}
 
     <form method="POST" action="{% url 'login' %}">
       {% csrf_token %}

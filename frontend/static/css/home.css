@@ -1,90 +1,119 @@
-/* ================= LEGAL AI CONTENT ================= */
-main {
+/* HOME PAGE STYLES */
+
+#home {
+    padding: 40px 20px;
     max-width: 900px;
     margin: 0 auto;
 }
 
-/* Heading */
-main h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    margin-bottom: 12px;
-    color: #222;
+#home h2 {
+    font-size: 32px;
+    color: #c9a24d;
+    margin-bottom: 10px;
+    text-align: center;
 }
 
-/* Intro text */
-main p {
+#home > p {
     font-size: 16px;
     color: #555;
+    text-align: center;
     margin-bottom: 30px;
 }
 
-/* Search input */
+/* Search Form */
+#questionForm {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 30px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
 #search {
-    width: 100%;
-    max-width: 520px;
-    padding: 14px 16px;
-    font-size: 15px;
-    border: 1px solid #ddd;
-    border-radius: 4px;
-    outline: none;
-    margin-right: 10px;
+    flex: 1;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    background-color: #fff;
+    color: #2b2b2b;
 }
 
 #search:focus {
     border-color: #c9a24d;
+    box-shadow: 0 0 5px rgba(201,162,77,0.3);
+    outline: none;
 }
 
-/* Ask button */
-main button {
-    padding: 14px 28px;
-    background: #c9a24d;
-    color: #111;
+#questionForm button {
+    padding: 12px 30px;
+    background-color: #c9a24d;
+    color: #fff;
     border: none;
-    border-radius: 4px;
-    font-size: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
-    transition: background 0.3s ease;
+    transition: all 0.3s ease;
 }
 
-main button:hover {
-    background: #b8943f;
+#questionForm button:hover {
+    background-color: rgba(201,162,77,0.85);
 }
 
-/* Features section */
-main h3 {
-    margin-top: 60px;
-    margin-bottom: 18px;
-    font-size: 24px;
-    color: #222;
+/* Message Container */
+#message-container {
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
-main ul {
+/* Features Section */
+#home h3 {
+    font-size: 22px;
+    color: #2b2b2b;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#home ul {
     list-style: none;
-    padding-left: 0;
+    padding: 0;
+    max-width: 500px;
+    margin: 0 auto 30px;
 }
 
-main ul li {
-    font-size: 15px;
-    color: #444;
-    padding: 10px 0;
-    position: relative;
-    padding-left: 24px;
+#home ul li {
+    padding: 15px;
+    margin-bottom: 10px;
+    background-color: #f5f5f5;
+    border-left: 4px solid #c9a24d;
+    border-radius: 4px;
+    font-size: 16px;
+    color: #333;
+    transition: all 0.3s ease;
 }
 
-main ul li::before {
-    content: "✔";
-    position: absolute;
-    left: 0;
-    color: #c9a24d;
+#home ul li:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transform: translateX(5px);
 }
 
 /* Disclaimer */
 .disclaimer {
-    margin-top: 60px;
-    padding: 16px 20px;
-    background: #f8f8f8;
-    border-left: 4px solid #c9a24d;
+    padding: 15px;
+    background-color: #fff3cd;
+    color: #856404;
+    border-left: 4px solid #ffc107;
+    border-radius: 4px;
     font-size: 14px;
-    color: #555;
+    font-weight: 500;
+    margin-top: 30px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
 }

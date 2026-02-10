@@ -1,20 +1,29 @@
+
 {% extends 'base.html' %}
+{% load static %}
 {% block content %}
 <section id="home">
 <h2>AI-Powered Legal Assistance</h2>
-<p>Ask questions, explore laws, and get guidance.</p>
-<input id="search" placeholder="Ask a legal question">
-<button onclick="location.href='/chatbot/'">Ask</button>
+<p>Welcome, {{ user.name|default:"User" }}! Ask questions, explore laws, and get guidance.</p>
 
+<!-- Search Form -->
+<form id="questionForm" method="POST" action="{% url 'search_questions' %}">
+  {% csrf_token %}
+  <input id="search" name="question" placeholder="Ask a legal question" value="{{ request.session.current_question|default:'' }}" required>
+  <button type="button" onclick="submitQuestion()">Ask</button>
+</form>
+
+<div id="message-container"></div>
 
 <h3>Features</h3>
 <ul>
-<li>Legal Chatbot</li>
-<li>Law Explorer</li>
-<li>Personalized Recommendations</li>
+<li>✓ Legal Chatbot - Get instant answers to legal questions</li>
+<li>✓ Law Explorer - Browse and understand legal documents</li>
+<li>✓ Personalized Recommendations - Get tailored legal guidance</li>
 </ul>
-
 
 <div class="disclaimer">⚠ I am not a lawyer. This system provides informational guidance only.</div>
 </section>
+
+<script src="{% static 'js/index.js' %}"></script>
 {% endblock %}
