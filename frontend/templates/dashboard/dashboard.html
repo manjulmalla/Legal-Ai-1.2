@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<section id="dashboard">
+<div class="dashboard-wrapper">
+
+    <!-- Page Header -->
+    <div class="dashboard-header">
+        <h2>Dashboard</h2>
+        <p>Overview of your legal activities and insights</p>
+    </div>
+
+    <!-- Cards Section -->
+    <div class="dashboard-cards">
+
+        <div class="dashboard-card">
+            <div class="card-icon">⚖️</div>
+            <h3>Chatbot Interactions</h3>
+            <p>Track your recent AI conversations and responses.</p>
+            <span class="card-stat">23 chats this week</span>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">📚</div>
+            <h3>Laws Explored</h3>
+            <p>See which laws you’ve searched and explored recently.</p>
+            <span class="card-stat">12 laws explored</span>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">📝</div>
+            <h3>Saved Preferences</h3>
+            <p>Review your current personalization and notification settings.</p>
+            <span class="card-stat">3 topics selected</span>
+        </div>
+
+        <div class="dashboard-card">
+            <div class="card-icon">🔔</div>
+            <h3>Notifications</h3>
+            <p>Check your AI alerts and updates regarding legal changes.</p>
+            <span class="card-stat">2 new alerts</span>
+        </div>
+
+    </div>
+
+    <!-- Recent Activity Table -->
+    <div class="dashboard-activity">
+        <h3>Recent Activity</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Action</th>
+                    <th>Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>2026-01-24</td>
+                    <td>Chatbot Question</td>
+                    <td>“What are employee rights for overtime pay?”</td>
+                </tr>
+                <tr>
+                    <td>2026-01-23</td>
+                    <td>Law Explored</td>
+                    <td>“Companies Act, 2013”</td>
+                </tr>
+                <tr>
+                    <td>2026-01-22</td>
+                    <td>Preferences Updated</td>
+                    <td>Selected topics: Corporate, Labor Law</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+</section>
+{% endblock %}

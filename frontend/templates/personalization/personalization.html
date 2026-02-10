@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<section id="personalization">
+<div class="personalization-wrapper">
+
+    <!-- Header -->
+    <div class="personal-header">
+        <h2>Personalize Your Legal AI</h2>
+        <p>Customize your experience, topics of interest, and notifications.</p>
+    </div>
+
+    <!-- Personalization Form -->
+    <form class="personal-form">
+
+        <!-- Favorite Topics -->
+        <div class="form-group">
+            <label for="topics">Favorite Legal Topics</label>
+            <select id="topics" multiple>
+            <option value="Constitution of Nepal 2072">Constitution of Nepal 2072</option>
+            <option value="Muluki Criminal Code">Muluki Criminal Code</option>
+            <option value="Muluki Procedure">Muluki Procedure</option>
+            <option value="Evidence Act">Evidence Act</option>
+        
+            </select>
+        </div>
+
+        <!-- Notification Settings -->
+        <div class="form-group">
+            <label>Notifications</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox"> Weekly Updates</label>
+                <label><input type="checkbox"> Law Changes Alerts</label>
+                <label><input type="checkbox"> AI Recommendations</label>
+            </div>
+        </div>
+
+        <!-- Theme Preference -->
+        <div class="form-group">
+            <label>Theme Preference</label>
+            <div class="radio-group">
+                <label><input type="radio" name="theme" checked> Light</label>
+                <label><input type="radio" name="theme"> Dark</label>
+            </div>
+        </div>
+
+        <button type="submit">Save Preferences</button>
+    </form>
+
+    <!-- Disclaimer -->
+    <div class="personal-disclaimer">
+        ⚠ These settings will personalize your AI assistant experience. Data is stored securely.
+    </div>
+
+</div>
+</section>
+{% endblock %}

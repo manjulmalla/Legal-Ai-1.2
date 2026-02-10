@@ -1,0 +1,129 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block content %}
+<section id="explorer">
+  <div class="law-explorer">
+
+    <!-- Page Header -->
+    <div class="law-header">
+      <h2>Law Explorer</h2>
+      <p>Browse, search, and understand laws with AI-assisted insights</p>
+    </div>
+
+    <!-- Language Toggle -->
+    <div class="language-toggle">
+      <button class="lang-btn active" data-lang="en">English</button>
+      <button class="lang-btn" data-lang="np">नेपाली</button>
+    </div>
+
+    <!-- Search + Filter -->
+    <div class="law-search">
+      <input type="text" id="law-search" placeholder="Search laws, acts, or sections...">
+      <select id="law-category">
+        <option value="">All Categories</option>
+        <option value="Constitution of Nepal 2072">Constitution of Nepal 2072</option>
+        <option value="Muluki Criminal Code">Muluki Criminal Code</option>
+        <option value="Muluki Procedure">Muluki Procedure</option>
+        <option value="Evidence Act">Evidence Act</option>
+      </select>
+      <button id="search-btn">Search</button>
+    </div>
+
+    <!-- Law List -->
+    <div class="law-list">
+
+      <!-- Law Card Example -->
+      <div class="law-card" data-category="Constitution of Nepal 2072">
+        <h3 class="law-title" data-en="Preliminary" data-np="
+प्रारम्भिक">Preliminary</h3>
+        <p class="law-summary" data-en="Defines criminal offenses and penalties applicable across Nepal." data-np="नेपालभर लागू हुने फौजदारी अपराध र दण्डलाई परिभाषित गर्दछ।">
+          Defines criminal offenses and penalties applicable across Nepal.
+        </p>
+        <span class="law-tag">Constitution of Nepal 2072</span>
+
+        <!-- Sections (collapsible) -->
+        <div class="law-sections">
+          <button class="toggle-sections">View Sections ↓</button>
+          <ul class="sections-list" style="display:none;">
+            <li data-en="Section 1: Short Title" data-np="धारा 1: छोटो शीर्षक">Section 1: Short Title</li>
+            <li data-en="Section 2: Definitions" data-np="धारा 2: परिभाषा">Section 2: Definitions</li>
+            <li data-en="Section 3: Punishments" data-np="धारा 3: सजायहरू">Section 3: Punishments</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="law-card" data-category="Corporate Law">
+        <h3 class="law-title" data-en="Companies Act, 2013" data-np="कम्पनी ऐन, २०१३">Citizenship</h3>
+        <p class="law-summary" data-en="Regulates incorporation, responsibilities, and governance of companies." data-np="कम्पनीहरूको दर्ता, जिम्मेवारी, र प्रशासन नियमन गर्दछ।">
+          Regulates incorporation, responsibilities, and governance of companies.
+        </p>
+        <span class="law-tag">Muluki civil code & Procedure</span>
+        <div class="law-sections">
+          <button class="toggle-sections">Explore Sections ↓</button>
+          <ul class="sections-list" style="display:none;">
+            <li data-en="Section 1: Incorporation" data-np="धारा 1: दर्ता">Section 1: Incorporation</li>
+            <li data-en="Section 2: Responsibilities" data-np="धारा 2: जिम्मेवारी">Section 2: Responsibilities</li>
+            <li data-en="Section 3: Governance" data-np="धारा 3: प्रशासन">Section 3: Governance</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="law-card" data-category="Labor Law">
+        <h3 class="law-title" data-en="Industrial Disputes Act" data-np="औद्योगिक विवाद ऐन">Industrial Disputes Act</h3>
+        <p class="law-summary" data-en="Governs employer–employee disputes and labor protections." data-np="नियोक्ता–कर्मचारी विवाद र श्रम सुरक्षा नियमन गर्दछ।">
+          Governs employer–employee disputes and labor protections.
+        </p>
+        <span class="law-tag">Evidence Law</span>
+        <div class="law-sections">
+          <button class="toggle-sections">Read Sections ↓</button>
+          <ul class="sections-list" style="display:none;">
+            <li data-en="Section 1: Scope" data-np="धारा 1: क्षेत्रफल">Section 1: Scope</li>
+            <li data-en="Section 2: Settlements" data-np="धारा 2: सम्झौता">Section 2: Settlements</li>
+            <li data-en="Section 3: Penalties" data-np="धारा 3: सजायहरू">Section 3: Penalties</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Disclaimer -->
+    <div class="law-disclaimer">
+      ⚠ Legal texts are provided for informational purposes only and may not reflect recent amendments.
+    </div>
+
+  </div>
+</section>
+
+<!-- Optional JS for toggles & language (frontend only) -->
+<script>
+  // Toggle sections per law
+  document.querySelectorAll('.toggle-sections').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const ul = btn.nextElementSibling;
+      if(ul.style.display === 'none') {
+        ul.style.display = 'block';
+        btn.textContent = btn.textContent.replace('↓','↑');
+      } else {
+        ul.style.display = 'none';
+        btn.textContent = btn.textContent.replace('↑','↓');
+      }
+    });
+  });
+
+  // Language toggle
+  const langBtns = document.querySelectorAll('.lang-btn');
+  langBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      const lang = btn.dataset.lang;
+      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      // Change law titles and summaries
+      document.querySelectorAll('.law-title').forEach(el => el.textContent = el.dataset[lang]);
+      document.querySelectorAll('.law-summary').forEach(el => el.textContent = el.dataset[lang]);
+      document.querySelectorAll('.sections-list li').forEach(el => el.textContent = el.dataset[lang]);
+    });
+  });
+</script>
+{% endblock %}

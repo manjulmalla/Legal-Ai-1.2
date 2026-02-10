@@ -1,0 +1,118 @@
+/* PERSONALIZATION PAGE STYLES */
+
+/* General wrapper */
+.personalization-wrapper {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f8f8f8; /* light background */
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2b2b2b; /* main text color */
+}
+
+/* Header */
+.personal-header h2 {
+    color: #c9a24d; /* gold accent */
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.personal-header p {
+    color: #666;
+    font-size: 16px;
+}
+
+/* Form groups */
+.personal-form .form-group {
+    margin-bottom: 20px;
+}
+
+/* Labels */
+.personal-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* Select box */
+.personal-form select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    color: #2b2b2b;
+    font-size: 15px;
+}
+
+.personal-form select option {
+    padding: 5px;
+}
+
+/* Checkbox & radio groups */
+.checkbox-group label,
+.radio-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #555;
+    cursor: pointer;
+}
+
+.checkbox-group input,
+.radio-group input {
+    margin-right: 8px;
+    accent-color: #c9a24d;
+}
+
+/* Submit button */
+.personal-form button[type="submit"] {
+    background-color: #c9a24d;
+    color: #fff;
+    font-weight: bold;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.personal-form button[type="submit"]:hover {
+    background-color: rgba(201,162,77,0.85);
+}
+
+/* Disclaimer */
+.personal-disclaimer {
+    margin-top: 25px;
+    padding: 12px 15px;
+    background-color: rgba(201,162,77,0.15);
+    border-left: 4px solid #c9a24d;
+    color: #666;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+/* Section spacing */
+#personalization {
+    padding: 60px 15px;
+    background-color: #eee;
+}
+
+/* Optional: Scrollable multi-select styling */
+.personal-form select[multiple] {
+    height: 120px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .personalization-wrapper {
+        margin: 20px;
+        padding: 20px;
+    }
+    .personal-header h2 {
+        font-size: 24px;
+    }
+}

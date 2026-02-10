@@ -1,0 +1,90 @@
+/* ================= LEGAL AI CONTENT ================= */
+main {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Heading */
+main h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-bottom: 12px;
+    color: #222;
+}
+
+/* Intro text */
+main p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+/* Search input */
+#search {
+    width: 100%;
+    max-width: 520px;
+    padding: 14px 16px;
+    font-size: 15px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    outline: none;
+    margin-right: 10px;
+}
+
+#search:focus {
+    border-color: #c9a24d;
+}
+
+/* Ask button */
+main button {
+    padding: 14px 28px;
+    background: #c9a24d;
+    color: #111;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+main button:hover {
+    background: #b8943f;
+}
+
+/* Features section */
+main h3 {
+    margin-top: 60px;
+    margin-bottom: 18px;
+    font-size: 24px;
+    color: #222;
+}
+
+main ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+main ul li {
+    font-size: 15px;
+    color: #444;
+    padding: 10px 0;
+    position: relative;
+    padding-left: 24px;
+}
+
+main ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #c9a24d;
+}
+
+/* Disclaimer */
+.disclaimer {
+    margin-top: 60px;
+    padding: 16px 20px;
+    background: #f8f8f8;
+    border-left: 4px solid #c9a24d;
+    font-size: 14px;
+    color: #555;
+}

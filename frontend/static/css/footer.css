@@ -1,0 +1,30 @@
+/* Footer Styling */
+footer {
+    background-color: #1f2937; /* Dark gray background */
+    color: #f3f4f6;           /* Light text */
+    padding: 15px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around; /* Distribute items evenly */
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto;
+    flex-wrap: wrap; /* Wrap on small screens */
+    text-align: center;
+}
+
+.footer-item {
+    margin: 5px 10px;
+    font-size: 16px;
+}
+
+/* Optional: smaller font on mobile */
+@media (max-width: 600px) {
+    .footer-item {
+        font-size: 14px;
+        margin: 5px 0;
+    }
+}
